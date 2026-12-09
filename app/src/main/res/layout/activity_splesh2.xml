@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#102F43">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Hospital Bed Logo -->
+
+        <FrameLayout
+            android:layout_width="125dp"
+            android:layout_height="125dp"
+            android:background="#087F8C">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="🛏"
+                android:textSize="68sp"/>
+
+            <TextView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_gravity="top|end"
+                android:gravity="center"
+                android:background="#FFFFFF"
+                android:text="✚"
+                android:textColor="#087F8C"
+                android:textSize="23sp"
+                android:textStyle="bold"/>
+
+        </FrameLayout>
+
+        <!-- App Name -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="CareEquip"
+            android:textColor="#FFFFFF"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"/>
+
+        <!-- Hospital Tagline -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:layout_marginTop="12dp"
+            android:text="Hospital Equipment Rental &amp; Care"
+            android:textColor="#B8DDE4"
+            android:textSize="14sp" />
+
+        <!-- Loading -->
+
+        <ProgressBar
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_marginTop="38dp"
+            android:indeterminate="true"
+            android:indeterminateTint="#35D6C3"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Text -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="35dp"
+        android:gravity="center"
+        android:text="YOUR HEALTH, OUR PRIORITY"
+        android:textColor="#B8DDE4"
+        android:textSize="12sp"
+        android:letterSpacing="0.12"/>
+
+</RelativeLayout>
