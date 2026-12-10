@@ -1,3 +1,4 @@
+
 package com.example.myapplication
 
 import android.app.Activity
@@ -11,12 +12,7 @@ class Splesh_Activity2 : Activity() {
     private val handler = Handler(Looper.getMainLooper())
 
     private val navigateRunnable = Runnable {
-
-        val intent = Intent(
-            this,
-            MainActivity::class.java
-        )
-
+        val intent = Intent(this, MainActivity::class.java)
         startActivity(intent)
         finish()
     }
