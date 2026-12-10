@@ -6,7 +6,7 @@ import android.os.Handler
 import android.os.Looper
 import android.content.Intent
 
-class SplashActivity : Activity() {
+class Splesh_Activity2 : Activity() {
 
     private val handler = Handler(Looper.getMainLooper())
 
