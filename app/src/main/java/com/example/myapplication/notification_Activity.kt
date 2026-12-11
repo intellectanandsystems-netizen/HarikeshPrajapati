@@ -8,24 +8,22 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
 import android.widget.Button
-import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
-import androidx.annotation.RequiresPermission
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 
-class notification_Activity : AppCompatActivity() {
+
+class NotificationActivity : AppCompatActivity() {
     private val channelId = "assignment_channel"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
         setContentView(R.layout.activity_notification)
+
         createNotificationChannel()
 
-        val btnNotify = findViewById<Button>(R.id.btnNotify)
+        val btnNotify = findViewById<Button>(R.id.btnnotify)
 
         if (Build.VERSION.SDK_INT >= 33) {
             requestPermissions(
@@ -34,9 +32,8 @@ class notification_Activity : AppCompatActivity() {
             )
         }
 
-        btnNotify.setOnClickListener @androidx.annotation.RequiresPermission(android.Manifest.permission.POST_NOTIFICATIONS) {
+        btnNotify.setOnClickListener {
             showNotification()
-            Toast.makeText(this,"Sent",Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -61,7 +58,6 @@ class notification_Activity : AppCompatActivity() {
         }
     }
 
-    @RequiresPermission(Manifest.permission.POST_NOTIFICATIONS)
     private fun showNotification() {
 
         if (Build.VERSION.SDK_INT >= 33 &&
