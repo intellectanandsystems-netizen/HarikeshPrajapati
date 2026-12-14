@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+<<<<<<< HEAD
+=======
+local.properties
+>>>>>>> 9b6ef0be1711c8537e82b9c0414f223bee0e7b3b
